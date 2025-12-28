@@ -1,0 +1,24 @@
+.input-from-contorl-2 {
+  border: 1px solid gray;
+  outline: gray;
+}
+
+.input-from-contorl-2:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(68, 239, 91, 0.2);
+}
+.admission-card {
+  border-top: 3px solid var(--primary-color);
+  border-bottom: 3px solid var(--primary-color);
+  background: white;
+  padding: 30px;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.1);
+}
+.lebel-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+}

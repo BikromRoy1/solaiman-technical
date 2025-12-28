@@ -1,0 +1,14 @@
+.input-from-contorl {
+  border: 1px solid gray;
+  outline: gray;
+}
+.contact-from {
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+.form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 40px;
+  box-shadow: 0 0 40px 5px rgba(0, 0, 0, 0.05);
+}

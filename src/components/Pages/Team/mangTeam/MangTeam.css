@@ -1,0 +1,28 @@
+.Ad_Boarder_bg {
+  background-color: #f2f4f7;
+}
+.team-card {
+  padding: 40px 20px;
+}
+.team-card .team-thumb-wrap {
+  height: 192px;
+  width: 192px;
+  border: 1px solid #e0e5eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  transition: all 0.3s ease-in-out;
+}
+.team-card .team-thumb-wrap img {
+  height: 152px;
+  width: 152px;
+  object-fit: cover;
+  vertical-align: middle;
+  border-radius: 50%;
+}
+.team-card:hover.team-card .team-thumb-wrap {
+  border: 1px solid var(--primary-color);
+}

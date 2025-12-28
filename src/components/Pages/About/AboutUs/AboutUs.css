@@ -1,0 +1,31 @@
+.about-left {
+  position: relative;
+}
+.about-img::before {
+  content: '';
+  position: absolute;
+  left: 25%;
+  bottom: 5%;
+  width: 200px;
+  height: 200px;
+  border: 10px solid var(--primary-color);
+  border-radius: 50%;
+  z-index: -1;
+}
+.about-img img {
+  border-radius: 200px;
+}
+.about-img .img-2 {
+  margin-left: -20px;
+  margin-top: 110px;
+  border: 10px solid #fff;
+}
+.about-experience {
+  background: linear-gradient(to bottom right, #1bb57b 0%, #7fe3c2 100%);
+  position: absolute;
+  right: 90px;
+  top: -15px;
+  padding: 14px 25px;
+  border-radius: 100px;
+  text-align: center;
+}
